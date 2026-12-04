@@ -6,6 +6,8 @@
 
 مگر آنکه خلاف آن ذکر شده باشد، یادداشت‌های آموزشی، توضیحات، مثال‌ها و سایر مطالب تألیفی منتشرشده در این مخزن متعلق به نویسنده هستند.
 
+متن و تصاویر اسلایدهای درس مهندسی نرم‌افزار ۱ متعلق به استاد درس و صاحبان اصلی آن‌ها است؛ در این مخزن فقط ترجمه، توضیحات و نکات آموزشی نویسنده منتشر می‌شود.
+
 مطالب متعلق به اشخاص ثالث، همچنان متعلق به صاحبان اصلی آن‌ها هستند و استفاده از آن‌ها تابع مجوزها و شرایط مربوط به خودشان است.
 
 ---
@@ -47,7 +49,7 @@ https://github.com/Mehran00programmer
 
 مخزن اصلی:
 
-https://github.com/Mehran00programmer/Software-Engineering-1
+https://github.com/Mehran00programmer/Software-Engineering-Learning
 
 ---
 
@@ -63,11 +65,11 @@ https://github.com/Mehran00programmer/Software-Engineering-1
 
 نویسنده: مهران غلامی مقدم
 
-منبع: مخزن آموزش مهندسی نرم‌افزار ۱
+منبع: مخزن مهندسی نرم‌افزار ۱
 
 پیوند منبع اصلی:
 
-https://github.com/Mehran00programmer/Software-Engineering-1
+https://github.com/Mehran00programmer/Software-Engineering-Learning
 
 ---
 
